@@ -3,3 +3,5 @@
 - чтобы изменить направление вектора - изменить vx1 vx2 vy1 vy2
 - чтобы изменить радиус поворота - изменить radius 
 - чтобы изменить положение векторов - изменить x1 x2 y1 y2
+
+<img width="807" height="685" alt="image" src="https://github.com/user-attachments/assets/e5b9f1be-f92e-49b2-8d32-40cb612a1b6d" />
